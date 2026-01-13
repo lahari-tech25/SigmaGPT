@@ -1,0 +1,48 @@
+# ===========================
+# Node modules
+# ===========================
+
+# Backend
+Backend/node_modules/
+
+# Frontend
+Frontend/node_modules/
+
+# ===========================
+# Environment variables
+# ===========================
+
+# Backend env
+Backend/.env
+
+# Frontend env (if any)
+Frontend/.env
+
+# ===========================
+# Logs
+# ===========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# Build / Dist
+# ===========================
+
+# Ignore frontend build folder in Frontend (source), 
+# but keep the copy in Backend/build for deployment
+Frontend/dist/
+Frontend/build/
+
+# Backend build (if using transpilers like babel)
+Backend/dist/
+Backend/build_temp/
+
+# ===========================
+# OS / IDE Files
+# ===========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
