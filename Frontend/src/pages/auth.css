@@ -1,0 +1,79 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-form {
+  background: #fff;
+  padding: 50px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 40px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 14px 15px 15px 15px;
+  margin-bottom: 20px;
+  margin-right: 0px;
+  margin-left: -10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  color: #000000;
+}
+
+.auth-form input:focus {
+  border-color: #000000;
+}
+
+.auth-btn {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 14px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  text-align:center;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background-color: #333333;
+}
+
+.auth-text {
+  color: #000000;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+.auth-text a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-text a:hover {
+  text-decoration: underline;
+}
+
